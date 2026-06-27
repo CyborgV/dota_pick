@@ -58,7 +58,7 @@ HERO_ALIASES = {
     "Clinkz": ["克林克兹","小骷髅"],
     "Omniknight": ["全能骑士","全能","om","奶骑","圣骑"],
     "Enchantress": ["魅惑魔女","ench","小鹿"],
-    "Huskar": ["哈斯卡"],
+    "Huskar": ["哈斯卡","神灵","神灵武士"],
     "Night Stalker": ["夜魔","ns","夜行者"],
     "Broodmother": ["育母蜘蛛","蜘蛛","brood","母蜘蛛"],
     "Bounty Hunter": ["赏金猎人","赏金","bh","钱猎"],

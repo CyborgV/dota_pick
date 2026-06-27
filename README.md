@@ -20,7 +20,7 @@ BP 阶段别再凭感觉。这个小工具用天梯高分段(Divine + Immortal)�
 需要 Python 3.8+。
 
 ```bash
-git clone https://github.com/<your-name>/dota_pick.git
+git clone https://github.com/CyborgV/dota_pick.git
 cd dota_pick
 pip install -r requirements.txt
 ```
