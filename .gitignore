@@ -1,0 +1,23 @@
+# Stratz token —— 切勿提交
+.env
+
+# 运行时生成的数据缓存(首次运行自动重建)
+stratz_cache.npz
+stratz_meta.json
+stratz_partial.json
+draft_cache.npz
+draft_meta.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
